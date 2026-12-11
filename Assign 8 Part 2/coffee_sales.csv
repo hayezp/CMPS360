@@ -1,0 +1,36 @@
+Date,Coffee,Temperature,Size,Extra,Quantity,Unit Price
+2026-12-01,Regular Coffee,Hot,Small,None,8,2.50
+2026-12-01,Vanilla Latte,Iced,Medium,Vanilla Syrup,6,5.50
+2026-12-01,Caramel Macchiato,Iced,Large,Caramel Drizzle,7,6.50
+2026-12-01,Mocha,Hot,Medium,Whipped Cream,4,6.00
+2026-12-01,White Chocolate Mocha,Hot,Large,None,3,6.25
+2026-12-02,Regular Coffee,Hot,Medium,None,7,3.00
+2026-12-02,Vanilla Latte,Hot,Large,Vanilla Syrup,5,6.00
+2026-12-02,Caramel Macchiato,Iced,Medium,Caramel Drizzle,8,6.00
+2026-12-02,Mocha,Iced,Small,None,3,4.75
+2026-12-02,White Chocolate Mocha,Hot,Medium,Whipped Cream,4,6.50
+2026-12-03,Regular Coffee,Hot,Large,None,6,3.50
+2026-12-03,Vanilla Latte,Iced,Large,Extra Espresso Shot,9,6.50
+2026-12-03,Caramel Macchiato,Hot,Medium,Caramel Drizzle,5,6.00
+2026-12-03,Mocha,Hot,Large,Whipped Cream,4,6.50
+2026-12-03,White Chocolate Mocha,Iced,Medium,None,5,5.75
+2026-12-04,Regular Coffee,Hot,Small,None,9,2.50
+2026-12-04,Vanilla Latte,Iced,Medium,Vanilla Syrup,10,5.50
+2026-12-04,Caramel Macchiato,Iced,Large,Extra Espresso Shot,8,7.00
+2026-12-04,Mocha,Iced,Medium,Whipped Cream,5,6.00
+2026-12-04,White Chocolate Mocha,Hot,Large,Whipped Cream,6,7.00
+2026-12-05,Regular Coffee,Hot,Medium,Extra Espresso Shot,10,4.00
+2026-12-05,Vanilla Latte,Iced,Large,Vanilla Syrup,14,6.00
+2026-12-05,Caramel Macchiato,Iced,Large,Caramel Drizzle,12,6.50
+2026-12-05,Mocha,Hot,Medium,None,7,5.25
+2026-12-05,White Chocolate Mocha,Iced,Large,Extra Espresso Shot,9,7.25
+2026-12-06,Regular Coffee,Hot,Small,None,11,2.50
+2026-12-06,Vanilla Latte,Hot,Medium,Vanilla Syrup,12,5.50
+2026-12-06,Caramel Macchiato,Iced,Medium,Caramel Drizzle,10,6.00
+2026-12-06,Mocha,Hot,Large,Whipped Cream,6,6.50
+2026-12-06,White Chocolate Mocha,Iced,Large,Whipped Cream,8,7.00
+2026-12-07,Regular Coffee,Hot,Medium,None,8,3.00
+2026-12-07,Vanilla Latte,Iced,Medium,None,7,5.00
+2026-12-07,Caramel Macchiato,Iced,Large,Caramel Drizzle,6,6.50
+2026-12-07,Mocha,Hot,Small,Whipped Cream,4,5.50
+2026-12-07,White Chocolate Mocha,Hot,Medium,Extra Espresso Shot,5,6.75
